@@ -1,6 +1,7 @@
 # LTF-MMP8-inflammation-analysis
 Code for bioinformatics analysis of LTF and MMP8 in systemic inflammation and lung injury
 
+## Publication
 **"Integrative Bioinformatics and Machine Learning Reveal an Association of LTF and MMP8 with Systemic Inflammation and Lung Injury"**
 
 ## Quick Links
