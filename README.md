@@ -1,5 +1,6 @@
 # LTF-MMP8-inflammation-analysis
 Code for bioinformatics analysis of LTF and MMP8 in systemic inflammation and lung injury
+
 **"Integrative Bioinformatics and Machine Learning Reveal an Association of LTF and MMP8 with Systemic Inflammation and Lung Injury"**
 
 ## Quick Links
@@ -39,10 +40,4 @@ The R scripts should be run in numerical order:
 ## Requirements
 Key R packages: limma, WGCNA, ggplot2, glmnet, clusterProfiler, CIBERSORT, ggpubr, ggExtra
 
-17. `Association between immune infiltration and gene expression.R`
 
-## Citation
-Please cite our paper if you use this code.
-
-## License
-MIT License
